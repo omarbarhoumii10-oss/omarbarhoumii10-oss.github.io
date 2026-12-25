@@ -9,6 +9,7 @@
   <meta property="og:title" content="TOUNES – Le Voyage – Omar Barhoumi">
   <meta property="og:description" content="A virtual museum of Tunisian culture, in your browser.">
   <meta property="og:url" content="https://omarbarhoumii10-oss.github.io/projects/tounes.html">
+  <meta property="og:image" content="https://omarbarhoumii10-oss.github.io/assets/projects/tounes/poster.webp">
   <meta name="theme-color" content="#f3f5fe">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -29,6 +30,8 @@
       <symbol id="github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.55-.17.55-.38 0-.19-.01-.82-.01-1.490-2.010.37-2.530-.49-2.690-.94-.09-.23-.48-.94-.82-1.130-.28-.15-.68-.52-.01-.53.63-.01 1.080.58 1.230.82.72 1.210 1.870.87 2.330.66.07-.52.28-.87.51-1.070-1.780-.2-3.640-.89-3.640-3.950 0-.87.31-1.590.82-2.150-.08-.2-.36-1.020.08-2.120 0 0 .67-.21 2.200.82.64-.18 1.320-.27 2-.27.68 0 1.360.09 2 .27 1.530-1.040 2.200-.82 2.200-.82.44 1.100.16 1.920.08 2.120.51.56.82 1.270.82 2.150 0 3.070-1.870 3.750-3.650 3.950.29.25.54.73.54 1.480 0 1.070-.01 1.930-.01 2.200 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.420-3.580-8-8-8z"/></symbol>
       <symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round"><rect x="2.500" y="4.500" width="19" height="15" rx="2"/><path d="m3.500 6.500 8.500 6.500 8.500-6.500"/></g></symbol>
       <symbol id="museum" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.500 1.500 6.800V9h21V6.800zM4 10.500h3v7H4zM8.700 10.500h2.600v7H8.700zM12.700 10.500h2.600v7h-2.600zM17 10.500h3v7h-3zM2.500 18.800h19V20h-19zM1.500 20.700h21v1.800h-21z"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
     </defs>
   </svg>
 
@@ -60,14 +63,39 @@
         <p class="tagline">A virtual museum of Tunisian culture, in your browser.</p>
       </div>
       <div class="actions">
-        <a class="btn btn-primary" href="https://github.com/omarbarhoumii10-oss/tounes-voyage" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+        <a class="btn btn-primary" href="#demo" data-play><svg class="i" aria-hidden="true"><use href="#play"/></svg>Watch demo</a>
+        <a class="btn btn-ghost" href="https://github.com/omarbarhoumii10-oss/tounes-voyage" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
         <!-- LIVE DEMO: replace this span with <a class="btn btn-ghost" href="URL" target="_blank" rel="noopener">Live Demo</a> -->
         <span class="btn btn-ghost btn-soon">Live Demo – coming soon</span>
       </div>
     </section>
 
     <section class="media" aria-label="Demo and screenshots">
-      <p class="missing">Screenshots coming soon.</p>
+      <figure class="demo" id="demo">
+        <video controls playsinline preload="metadata" width="1280" height="606" poster="../assets/projects/tounes/poster.webp" aria-label="TOUNES – Le Voyage demo video">
+          <source src="../assets/projects/tounes/demo.mp4" type="video/mp4">
+          <a href="../assets/projects/tounes/demo.mp4">Download the demo video</a>
+        </video>
+        <figcaption>Screen recording, 58 seconds, no sound. The 360° scenes shown are computer-generated demo panoramas.</figcaption>
+      </figure>
+      <ul class="shots">
+        <li><a href="../assets/projects/tounes/places.webp" data-shot>
+          <img src="../assets/projects/tounes/places.webp" width="1280" height="606" alt="Page listing the Zitouna Mosque, the souk, the traditional house and the Bardo Museum" loading="lazy">
+          <span>Choosing a place to visit</span>
+        </a></li>
+        <li><a href="../assets/projects/tounes/zitouna.webp" data-shot>
+          <img src="../assets/projects/tounes/zitouna.webp" width="1280" height="606" alt="360° view of the Zitouna Mosque courtyard with its history panel" loading="lazy">
+          <span>The Zitouna Mosque (demo panorama)</span>
+        </a></li>
+        <li><a href="../assets/projects/tounes/souk.webp" data-shot>
+          <img src="../assets/projects/tounes/souk.webp" width="1280" height="606" alt="360° view of a vaulted souk alley with its history panel" loading="lazy">
+          <span>The souk (demo panorama)</span>
+        </a></li>
+        <li><a href="../assets/projects/tounes/house.webp" data-shot>
+          <img src="../assets/projects/tounes/house.webp" width="1280" height="606" alt="360° view of a tiled patio with a blue door" loading="lazy">
+          <span>The traditional house (demo panorama)</span>
+        </a></li>
+      </ul>
     </section>
 
     <div class="grid">
@@ -117,6 +145,13 @@
     <hr>
     <a class="up" href="#top" aria-label="Back to top"><svg class="i " aria-hidden="true"><use href="#arrow"/></svg></a>
   </footer>
+
+  <dialog class="lightbox" aria-label="Screenshots">
+    <button type="button" class="lb-close" aria-label="Close"><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+    <button type="button" class="lb-prev" aria-label="Previous screenshot"><svg class="i" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <figure><img src="data:," alt=""><figcaption aria-live="polite"></figcaption></figure>
+    <button type="button" class="lb-next" aria-label="Next screenshot"><svg class="i" aria-hidden="true"><use href="#arrow"/></svg></button>
+  </dialog>
 
   <script src="../js/main.js"></script>
   <script src="../js/project.js"></script>

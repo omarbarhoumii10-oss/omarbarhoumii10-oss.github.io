@@ -23,8 +23,6 @@
 .shots img { width: 100%; height: auto; border-radius: .9rem; border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform .2s; }
 .shots a:hover img { transform: translateY(-3px); }
 .shots span { display: block; margin-top: .5rem; font-size: .85rem; line-height: 1.35; color: var(--muted); }
-.missing { margin-top: 1.2rem; padding: 1.4rem; border: 2px dashed var(--rule); border-radius: 1.2rem; text-align: center; font-weight: 550; color: var(--muted); }
-.missing:first-child { padding: 4.5rem 1.4rem; margin-top: 0; }
 
 .grid { display: grid; grid-template-columns: 3fr 2fr; gap: 1.3rem; margin-top: 2rem; }
 .panel { padding: 1.5rem 1.6rem; border-radius: 1.5rem; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
