@@ -18,12 +18,11 @@
 .demo video { display: block; width: 100%; height: auto; aspect-ratio: 1280 / 612; border-radius: 1.5rem; background: #060b22; border: 1px solid var(--line); box-shadow: var(--shadow), 0 0 3rem #1649fd33; }
 .demo figcaption { margin-top: .6rem; font-size: .9rem; color: var(--muted); }
 .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.2rem; }
-.shots-one { grid-template-columns: 1fr; margin-top: 0; }
+.shots-three { grid-template-columns: repeat(3, 1fr); }
 .shots a { display: block; cursor: zoom-in; }
 .shots img { width: 100%; height: auto; border-radius: .9rem; border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform .2s; }
 .shots a:hover img { transform: translateY(-3px); }
 .shots span { display: block; margin-top: .5rem; font-size: .85rem; line-height: 1.35; color: var(--muted); }
-.shots-one span { font-size: .9rem; }
 .missing { margin-top: 1.2rem; padding: 1.4rem; border: 2px dashed var(--rule); border-radius: 1.2rem; text-align: center; font-weight: 550; color: var(--muted); }
 .missing:first-child { padding: 4.5rem 1.4rem; margin-top: 0; }
 
@@ -66,8 +65,8 @@
   .intro .card-icon .i { width: 2.4rem; height: 2.4rem; }
   .card-leftover .intro .card-icon .i { width: 3.8rem; height: 3.8rem; }
   .tagline { font-size: 1.05rem; }
-  .shots { grid-template-columns: 1fr 1fr; }
-  .shots-one, .grid, .does, .learn { grid-template-columns: 1fr; }
+  .shots, .shots-three { grid-template-columns: 1fr 1fr; }
+  .grid, .does, .learn { grid-template-columns: 1fr; }
   .panel { padding: 1.25rem; }
   .lightbox[open] { grid-template-columns: 1fr 1fr; align-content: center; }
   .lightbox figure { grid-column: 1 / -1; grid-row: 1; }

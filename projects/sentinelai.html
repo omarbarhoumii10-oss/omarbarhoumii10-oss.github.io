@@ -9,7 +9,7 @@
   <meta property="og:title" content="SentinelAI – Omar Barhoumi">
   <meta property="og:description" content="Network intrusion detection, scored by machine learning and shown live.">
   <meta property="og:url" content="https://omarbarhoumii10-oss.github.io/projects/sentinelai.html">
-  <meta property="og:image" content="https://omarbarhoumii10-oss.github.io/assets/projects/sentinelai/dashboard.webp">
+  <meta property="og:image" content="https://omarbarhoumii10-oss.github.io/assets/projects/sentinelai/poster.webp">
   <meta name="theme-color" content="#f3f5fe">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -63,18 +63,33 @@
         <p class="tagline">Network intrusion detection, scored by machine learning and shown live.</p>
       </div>
       <div class="actions">
-        <a class="btn btn-primary" href="https://github.com/omarbarhoumii10-oss/sentinel-ai" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
+        <a class="btn btn-primary" href="#demo" data-play><svg class="i" aria-hidden="true"><use href="#play"/></svg>Watch demo</a>
+        <a class="btn btn-ghost" href="https://github.com/omarbarhoumii10-oss/sentinel-ai" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#github"/></svg>View on GitHub</a>
       </div>
     </section>
 
     <section class="media" aria-label="Demo and screenshots">
-      <ul class="shots shots-one">
+      <figure class="demo" id="demo">
+        <video controls playsinline preload="metadata" width="1280" height="610" poster="../assets/projects/sentinelai/poster.webp" aria-label="SentinelAI demo video">
+          <source src="../assets/projects/sentinelai/demo.mp4" type="video/mp4">
+          <a href="../assets/projects/sentinelai/demo.mp4">Download the demo video</a>
+        </video>
+        <figcaption>Screen recording, 31 seconds, no sound. It replays NSL-KDD test data. The rates change with each run, so they differ from the first screenshot below.</figcaption>
+      </figure>
+      <ul class="shots shots-three">
         <li><a href="../assets/projects/sentinelai/dashboard.webp" data-shot>
           <img src="../assets/projects/sentinelai/dashboard.webp" width="1901" height="860" alt="SentinelAI dashboard with key figures, traffic by predicted class and the live alert table" loading="lazy">
           <span>Live dashboard on replayed NSL-KDD test data. In this run: 63.2% detection rate, 76.6% accuracy.</span>
         </a></li>
+        <li><a href="../assets/projects/sentinelai/alerts.webp" data-shot>
+          <img src="../assets/projects/sentinelai/alerts.webp" width="1280" height="610" alt="Table of alerts with the predicted class, confidence, service and ground truth of each connection" loading="lazy">
+          <span>Each prediction next to its ground truth</span>
+        </a></li>
+        <li><a href="../assets/projects/sentinelai/paused.webp" data-shot>
+          <img src="../assets/projects/sentinelai/paused.webp" width="1280" height="610" alt="Dashboard with the alert feed paused and a button to resume it" loading="lazy">
+          <span>The alert feed, paused</span>
+        </a></li>
       </ul>
-      <p class="missing">Demo video coming soon.</p>
     </section>
 
     <div class="grid">
