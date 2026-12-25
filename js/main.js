@@ -33,7 +33,8 @@ document.addEventListener('keydown', (e) => {
 // Active link: the last section whose top has passed the upper third of the
 // screen. At the page end, sections too low to get there share the remainder,
 // so the link just clicked wins.
-const links = [...nav.querySelectorAll('a')];
+// Project pages link back to the home page, so they have no section to follow.
+const links = [...nav.querySelectorAll('a[href^="#"]')];
 const sections = links.map((a) => document.querySelector(a.hash));
 let clicked = null;
 function onScroll() {

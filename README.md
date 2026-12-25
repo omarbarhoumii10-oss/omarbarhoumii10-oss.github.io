@@ -17,10 +17,14 @@ python -m http.server 8000
 ## Structure
 
 ```
-index.html                    page content
+index.html                    home page
+projects/                     one page per project
 css/style.css                 themes, layout, responsive rules
+css/project.css               project pages
 js/main.js                    theme switch, mobile menu, active link
+js/project.js                 demo button and screenshot viewer
 assets/                       photo, icons, font
+assets/projects/              videos and screenshots of each project
 .github/workflows/deploy.yml  GitHub Pages deployment
 ```
 

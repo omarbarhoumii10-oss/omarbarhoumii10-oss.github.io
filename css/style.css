@@ -213,7 +213,7 @@ h1 span { color: var(--accent); }
 /* coloured edge that follows the rounded corner */
 .card::before { content: ""; position: absolute; inset: -1px; border-radius: inherit; border-left: 5px solid var(--c); mask: linear-gradient(#000 25%, transparent 85%); pointer-events: none; }
 .card:hover { transform: translateY(-5px); box-shadow: 0 1rem 2.2rem color-mix(in srgb, var(--c) 28%, transparent); }
-.card-queue { --c: #7c3aed; } .card-tounes { --c: #ff8a2a; } .card-leftover { --c: #1fc98b; }
+.card-sentinel { --c: #2563ff; } .card-queue { --c: #7c3aed; } .card-tounes { --c: #ff8a2a; } .card-leftover { --c: #1fc98b; }
 .card-icon { display: grid; place-items: center; width: 3.55rem; height: 3.55rem; border-radius: 1rem; color: #fff; background: linear-gradient(145deg, color-mix(in srgb, var(--c) 82%, #fff), var(--c)); box-shadow: 0 .5rem 1rem color-mix(in srgb, var(--c) 28%, transparent); }
 .card-sentinel .card-icon { border-radius: 1.3rem 1.3rem 1.7rem 1.7rem; }
 .card-icon .i { width: 2.2rem; height: 2.2rem; }
@@ -221,11 +221,15 @@ h1 span { color: var(--accent); }
 .card-leftover .card-icon .i { width: 3.3rem; height: 3.3rem; }
 .card h3 { padding-right: 2rem; font-size: 1.05rem; font-weight: 680; letter-spacing: -.02em; }
 .card-text p { margin-top: .15rem; font-size: .86rem; line-height: 1.22; color: var(--muted); }
+/* the title link covers the whole card */
+.card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.card h3 a:focus-visible { outline: 0; }
+.card h3 a:focus-visible::after { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 1.5rem; }
 .card-go { position: absolute; right: .8rem; top: .75rem; display: grid; place-items: center; width: 1.95rem; height: 1.95rem; border-radius: 50%; background: var(--surface-solid); color: var(--accent); box-shadow: var(--shadow-sm); transition: background-color .2s, color .2s; }
-.card-go:hover { background: var(--blue); color: #fff; }
+.card:hover .card-go { background: var(--blue); color: #fff; }
 .tags { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .35rem; margin: .5rem 0 .75rem; }
 .tags li { padding: .2rem .55rem; border-radius: 1rem; background: var(--chip); color: var(--chip-ink); font-size: .72rem; font-weight: 550; }
-.card-link { grid-column: 1 / -1; justify-self: start; display: flex; align-items: center; gap: .5rem; min-height: 1.7rem; font-size: .8rem; font-weight: 600; }
+.card-link { position: relative; z-index: 1; grid-column: 1 / -1; justify-self: start; display: flex; align-items: center; gap: .5rem; min-height: 1.7rem; font-size: .8rem; font-weight: 600; }
 .card-link:hover { color: var(--accent); }
 
 /* Skills and contact */
